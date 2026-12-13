@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>最近发展区 · 每日认知拓展 (ZPD Daily)</title>
+    <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
+    <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：第一性原理、失效边界、跨学科联想与苏格拉底式反问。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 13 Dec 2026 04:51:41 +0000</lastBuildDate>
+    <item>
+      <title>率失真理论与状态抽象的极限：智能体究竟该“忘记”多少物理世界？</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-rate-distortion-and-state-abstraction</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-rate-distortion-and-state-abstraction</guid>
+      <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+      <description>从香农率失真理论、信息瓶颈到诺贝尔经济学奖的“理性疏忽”，重新审视具身智能中符号抽象与端到端感知之间的根本信息权衡。</description>
+    </item>
+  </channel>
+</rss>
