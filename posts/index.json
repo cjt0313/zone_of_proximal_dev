@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-13-foc-current-loop-to-actuator-bom",
+    "file": "2026-12-13-foc-current-loop-to-actuator-bom.md",
+    "date": "2026-12-13",
+    "title": "从 FOC 电流环到关节模组 BOM：机器人创业者的第一个「机电-成本」耦合约束",
+    "summary": "从 d-q 轴电流环带宽与电机常数 Km 的物理上限出发，逐层拆解准直驱与谐波关节模组的 BOM 结构、良率敏感度、毛利爬坡与现金流杠杆。",
+    "domain": "电机控制与硬件成本",
+    "level": "L3",
+    "tags": [
+      "FOC",
+      "电流环带宽",
+      "关节模组",
+      "BOM成本",
+      "供应链良率",
+      "硬科技创业"
+    ]
+  },
+  {
     "slug": "2026-12-13-rate-distortion-and-state-abstraction",
     "file": "2026-12-13-rate-distortion-and-state-abstraction.md",
     "date": "2026-12-13",
@@ -13,12 +30,6 @@
       "状态抽象",
       "理性疏忽",
       "具身决策"
-    ],
-    "cross_domains": [
-      "信息论",
-      "宏观经济学",
-      "视觉神经科学",
-      "机器人规划"
     ]
   }
 ]

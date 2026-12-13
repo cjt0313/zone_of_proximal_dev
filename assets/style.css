@@ -480,6 +480,52 @@ body {
   padding: 8px 0;
 }
 
+.markdown-body .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 24px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.markdown-body thead th {
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-weight: 600;
+  text-align: left;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.markdown-body td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  color: var(--text);
+}
+
+.markdown-body tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown-body tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--surface-subtle) 45%, transparent);
+}
+
+.markdown-body tbody tr:hover {
+  background: var(--accent-soft);
+}
+
 .article-pager {
   display: flex;
   justify-content: space-between;

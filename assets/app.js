@@ -58,7 +58,7 @@
     els.homeView.classList.remove("hidden");
     els.articleView.classList.add("hidden");
     els.progress.style.width = "0%";
-    document.title = "Zone of Proximal Development · 每日认知边界拓展";
+    document.title = "Zone of Proximal Development · 机器人学家创业者的每日最近发展区";
 
     if (!state.posts.length) {
       els.featured.innerHTML = "";
@@ -102,7 +102,7 @@
       const domainOk = state.activeDomain === "全部" || p.domain === state.activeDomain;
       if (!domainOk) return false;
       if (!q) return true;
-      const hay = [p.title, p.summary, p.domain, ...(p.tags || []), ...(p.cross_domains || [])].join(" ").toLowerCase();
+      const hay = [p.title, p.summary, p.domain, ...(p.tags || [])].join(" ").toLowerCase();
       return hay.includes(q);
     });
 
@@ -147,8 +147,7 @@
       <span class="badge badge-level">${escapeHtml(post.level || "L3")}</span>
       ${(post.tags || []).map(t => `<span class="badge">${escapeHtml(t)}</span>`).join("")}
     `;
-    const cross = (post.cross_domains || []).length ? ` · 跨学科连接：${post.cross_domains.join(" / ")}` : "";
-    els.articleInfo.textContent = `发布日期：${post.date}${cross}`;
+    els.articleInfo.textContent = `发布日期：${post.date} · 核心模块：${post.domain || "机器人核心工程"}`;
     els.articleBody.innerHTML = '<p style="color:var(--text-muted)">正在加载文章...</p>';
 
     try {
@@ -173,6 +172,13 @@
       let html = marked.parse(bodyMd, { gfm: true, breaks: false });
       html = html.replace(/@@MATH_(?:BLOCK|INLINE)_(\d+)@@/g, (_, i) => mathPlaceholders[Number(i)]);
       els.articleBody.innerHTML = html;
+
+      els.articleBody.querySelectorAll("table").forEach(table => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "table-wrap";
+        table.parentNode.insertBefore(wrapper, table);
+        wrapper.appendChild(table);
+      });
 
       if (window.renderMathInElement) {
         window.renderMathInElement(els.articleBody, {
