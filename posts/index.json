@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-13-hardtech-term-sheet-and-npi-milestones",
+    "file": "2026-12-13-hardtech-term-sheet-and-npi-milestones.md",
+    "date": "2026-12-13",
+    "title": "硬科技 Term Sheet 的隐性估值折价：反稀释、清算优先权与 NPI 里程碑的现金流耦合",
+    "summary": "跳过股权与估值入门概念，直接用分段 Payoff 函数、加权平均反稀释代数与右偏 NPI 进度风险模型，量化拆解机器人公司在 Pre-A/A 轮 Term Sheet 中的隐性估值折价与分期交割（Tranche）陷阱。",
+    "domain": "硬科技创业进阶",
+    "level": "L4",
+    "tags": [
+      "TermSheet",
+      "反稀释",
+      "清算优先权",
+      "期权池",
+      "NPI里程碑",
+      "硬科技创业"
+    ]
+  },
+  {
     "slug": "2026-12-13-foc-current-loop-to-actuator-bom",
     "file": "2026-12-13-foc-current-loop-to-actuator-bom.md",
     "date": "2026-12-13",

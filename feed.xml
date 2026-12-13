@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:22:10 +0000</lastBuildDate>
+    <item>
+      <title>硬科技 Term Sheet 的隐性估值折价：反稀释、清算优先权与 NPI 里程碑的现金流耦合</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-hardtech-term-sheet-and-npi-milestones</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-hardtech-term-sheet-and-npi-milestones</guid>
+      <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+      <description>跳过股权与估值入门概念，直接用分段 Payoff 函数、加权平均反稀释代数与右偏 NPI 进度风险模型，量化拆解机器人公司在 Pre-A/A 轮 Term Sheet 中的隐性估值折价与分期交割（Tranche）陷阱。</description>
+    </item>
     <item>
       <title>从 FOC 电流环到关节模组 BOM：机器人创业者的第一个「机电-成本」耦合约束</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-foc-current-loop-to-actuator-bom</link>
