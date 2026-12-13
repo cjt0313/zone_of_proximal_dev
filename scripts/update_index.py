@@ -7,8 +7,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 SITE_URL = "https://cjt0313.github.io/zone_of_proximal_dev"
-SITE_TITLE = "最近发展区 · 机器人学家创业者 (ZPD Daily)"
-SITE_DESC = "聚焦机器人学家创业者的每日最近发展区：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。"
+SITE_TITLE = "最近发展区 · 每日认知拓展 (ZPD Daily)"
+SITE_DESC = "基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。"
 
 
 def parse_frontmatter(text: str):

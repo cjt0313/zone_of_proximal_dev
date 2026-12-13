@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>最近发展区 · 机器人学家创业者 (ZPD Daily)</title>
+    <title>最近发展区 · 每日认知拓展 (ZPD Daily)</title>
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
-    <description>聚焦机器人学家创业者的每日最近发展区：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
+    <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:18:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:19:34 +0000</lastBuildDate>
     <item>
       <title>从 FOC 电流环到关节模组 BOM：机器人创业者的第一个「机电-成本」耦合约束</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-foc-current-loop-to-actuator-bom</link>

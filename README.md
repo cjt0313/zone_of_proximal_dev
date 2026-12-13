@@ -1,4 +1,4 @@
-# Zone of Proximal Development · 机器人学家创业者的每日最近发展区
+# Zone of Proximal Development · 每日认知拓展
 
 基于维果茨基「最近发展区（Zone of Proximal Development, ZPD）」理论构建的硬科技与机器人创业每日深度阅读站点。
 

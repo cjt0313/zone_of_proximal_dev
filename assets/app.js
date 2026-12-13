@@ -58,7 +58,7 @@
     els.homeView.classList.remove("hidden");
     els.articleView.classList.add("hidden");
     els.progress.style.width = "0%";
-    document.title = "Zone of Proximal Development · 机器人学家创业者的每日最近发展区";
+    document.title = "Zone of Proximal Development · 每日认知拓展";
 
     if (!state.posts.length) {
       els.featured.innerHTML = "";
