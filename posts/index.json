@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom",
+    "file": "2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom.md",
+    "date": "2026-12-14",
+    "title": "EtherCAT 还是 CAN-FD？从 1 kHz 力控相位预算到整机线束 BOM 的系统权衡",
+    "summary": "从 1 kHz 阻抗与全身力控的相位延迟预算出发，量化对比 EtherCAT 分布式时钟与 CAN-FD 仲裁抖动的物理边界，并进一步映射到 28 自由度整机的芯片/线束 BOM、柔性拖链疲劳寿命与产线返修成本。",
+    "domain": "机器人核心工程与实时通信",
+    "level": "L3",
+    "tags": [
+      "EtherCAT",
+      "CAN-FD",
+      "实时控制",
+      "通信抖动",
+      "全身控制",
+      "线束BOM",
+      "整机架构"
+    ]
+  },
+  {
     "slug": "2026-12-13-hardtech-term-sheet-and-npi-milestones",
     "file": "2026-12-13-hardtech-term-sheet-and-npi-milestones.md",
     "date": "2026-12-13",

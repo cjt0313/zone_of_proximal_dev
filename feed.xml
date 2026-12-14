@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:01:45 +0000</lastBuildDate>
+    <item>
+      <title>EtherCAT 还是 CAN-FD？从 1 kHz 力控相位预算到整机线束 BOM 的系统权衡</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+      <description>从 1 kHz 阻抗与全身力控的相位延迟预算出发，量化对比 EtherCAT 分布式时钟与 CAN-FD 仲裁抖动的物理边界，并进一步映射到 28 自由度整机的芯片/线束 BOM、柔性拖链疲劳寿命与产线返修成本。</description>
+    </item>
     <item>
       <title>硬科技 Term Sheet 的隐性估值折价：反稀释、清算优先权与 NPI 里程碑的现金流耦合</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-13-hardtech-term-sheet-and-npi-milestones</link>
