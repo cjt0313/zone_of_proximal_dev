@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-15-hand-eye-calibration-drift-and-eol-cost",
+    "file": "2026-12-15-hand-eye-calibration-drift-and-eol-cost.md",
+    "date": "2026-12-15",
+    "title": "手眼标定为什么在产线和现场总在「漂」？从误差杠杆、热变形到下线标定工位成本",
+    "summary": "从外参角误差的臂展杠杆效应与结构热变形出发，拆解实验室高精度手眼标定在量产与客户现场失效的物理根源，并量化核算产线下线标定（EOL）工位的治具投入、产能节拍（UPH）与单台标定成本。",
+    "domain": "机器人视觉与产线标定工程",
+    "level": "L3",
+    "tags": [
+      "手眼标定",
+      "机器人视觉",
+      "外参漂移",
+      "机械公差",
+      "热变形",
+      "产线EOL",
+      "UPH"
+    ]
+  },
+  {
     "slug": "2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom",
     "file": "2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom.md",
     "date": "2026-12-14",

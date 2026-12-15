@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:02:26 +0000</lastBuildDate>
+    <item>
+      <title>手眼标定为什么在产线和现场总在「漂」？从误差杠杆、热变形到下线标定工位成本</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-15-hand-eye-calibration-drift-and-eol-cost</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-15-hand-eye-calibration-drift-and-eol-cost</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 +0000</pubDate>
+      <description>从外参角误差的臂展杠杆效应与结构热变形出发，拆解实验室高精度手眼标定在量产与客户现场失效的物理根源，并量化核算产线下线标定（EOL）工位的治具投入、产能节拍（UPH）与单台标定成本。</description>
+    </item>
     <item>
       <title>EtherCAT 还是 CAN-FD？从 1 kHz 力控相位预算到整机线束 BOM 的系统权衡</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-14-ethercat-vs-canfd-jitter-and-harness-bom</link>
