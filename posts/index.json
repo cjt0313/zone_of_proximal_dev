@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-16-hardware-cash-flow-ccc-and-moq-trap",
+    "file": "2026-12-16-hardware-cash-flow-ccc-and-moq-trap.md",
+    "date": "2026-12-16",
+    "title": "为什么「毛利 50%、订单暴涨」的机器人公司反而死于现金流？硬件 CCC、长交期备料与 MOQ 的量化沙盘",
+    "summary": "跳过基础财务报表科普，直击机器人整机放量期最致命的「增长型现金流陷阱」：通过 10 台/月扩产至 50 台/月的具体资金沙盘，拆解长交期器件备料、MOQ（最小起订量）与 B 端账期错配如何制造千万级现金黑洞，并给出从系统架构通用化到商务条款设计的系统解法。",
+    "domain": "硬科技创业进阶与供应链管理",
+    "level": "L3",
+    "tags": [
+      "硬件现金流",
+      "CCC",
+      "供应链管理",
+      "MOQ",
+      "营运资金",
+      "机器人创业",
+      "风险池化"
+    ]
+  },
+  {
     "slug": "2026-12-15-hand-eye-calibration-drift-and-eol-cost",
     "file": "2026-12-15-hand-eye-calibration-drift-and-eol-cost.md",
     "date": "2026-12-15",

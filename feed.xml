@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:02:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:02:24 +0000</lastBuildDate>
+    <item>
+      <title>为什么「毛利 50%、订单暴涨」的机器人公司反而死于现金流？硬件 CCC、长交期备料与 MOQ 的量化沙盘</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-16-hardware-cash-flow-ccc-and-moq-trap</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-16-hardware-cash-flow-ccc-and-moq-trap</guid>
+      <pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+      <description>跳过基础财务报表科普，直击机器人整机放量期最致命的「增长型现金流陷阱」：通过 10 台/月扩产至 50 台/月的具体资金沙盘，拆解长交期器件备料、MOQ（最小起订量）与 B 端账期错配如何制造千万级现金黑洞，并给出从系统架构通用化到商务条款设计的系统解法。</description>
+    </item>
     <item>
       <title>手眼标定为什么在产线和现场总在「漂」？从误差杠杆、热变形到下线标定工位成本</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-15-hand-eye-calibration-drift-and-eol-cost</link>
