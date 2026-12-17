@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:02:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:02:50 +0000</lastBuildDate>
+    <item>
+      <title>为什么实验室「改一版结构只要两小时」，量产却变成「烧掉 80 万、延期两月」？NPI 阶段门与 ECO 十倍成本定律</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-17-npi-stage-gates-and-eco-cost-law</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-17-npi-stage-gates-and-eco-cost-law</guid>
+      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+      <description>从「手板迭代」到「批量交付」是机器人科研团队创业最容易翻车的工程断层。本文围绕 NPI（新产品导入）的 EVT/DVT/PVT 阶段门与 ECO（工程变更）十倍成本定律，用具体机械结构与产线算例拆解改模费、呆滞料报废与 Burn Rate 延期成本，给出硬件冻结边界与变更审批的量化决策框架。</description>
+    </item>
     <item>
       <title>为什么「毛利 50%、订单暴涨」的机器人公司反而死于现金流？硬件 CCC、长交期备料与 MOQ 的量化沙盘</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-16-hardware-cash-flow-ccc-and-moq-trap</link>

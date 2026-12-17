@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-17-npi-stage-gates-and-eco-cost-law",
+    "file": "2026-12-17-npi-stage-gates-and-eco-cost-law.md",
+    "date": "2026-12-17",
+    "title": "为什么实验室「改一版结构只要两小时」，量产却变成「烧掉 80 万、延期两月」？NPI 阶段门与 ECO 十倍成本定律",
+    "summary": "从「手板迭代」到「批量交付」是机器人科研团队创业最容易翻车的工程断层。本文围绕 NPI（新产品导入）的 EVT/DVT/PVT 阶段门与 ECO（工程变更）十倍成本定律，用具体机械结构与产线算例拆解改模费、呆滞料报废与 Burn Rate 延期成本，给出硬件冻结边界与变更审批的量化决策框架。",
+    "domain": "硬件与整机系统设计",
+    "level": "L3",
+    "tags": [
+      "NPI",
+      "DFM",
+      "ECO",
+      "EVT-DVT-PVT",
+      "硬件工程",
+      "供应链管理",
+      "机器人量产"
+    ]
+  },
+  {
     "slug": "2026-12-16-hardware-cash-flow-ccc-and-moq-trap",
     "file": "2026-12-16-hardware-cash-flow-ccc-and-moq-trap.md",
     "date": "2026-12-16",
