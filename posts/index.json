@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-19-qdd-vs-harmonic-drive-inertia-and-bom",
+    "file": "2026-12-19-qdd-vs-harmonic-drive-inertia-and-bom.md",
+    "date": "2026-12-19",
+    "title": "准直驱（QDD）还是谐波减速器？从反射惯量、接触力控到关节模组 BOM 与良率的系统权衡",
+    "summary": "为什么四足和人形下肢普遍押注准直驱（QDD），而高精度协作臂与持续负载上肢依然离不开谐波减速器？本文以减速比 N 的平方律为核心，从反射惯量、接触冲击与铜损发热的第一性原理算例出发，拆解两类传动方案的物理边界、整机 BOM 成本与量产良率账，给出按自由度分层混搭的选型决策框架。",
+    "domain": "机器人核心工程与关节模组",
+    "level": "L3",
+    "tags": [
+      "准直驱QDD",
+      "谐波减速器",
+      "反射惯量",
+      "全身力控",
+      "关节模组",
+      "BOM成本",
+      "机器人工程"
+    ]
+  },
+  {
     "slug": "2026-12-17-npi-stage-gates-and-eco-cost-law",
     "file": "2026-12-17-npi-stage-gates-and-eco-cost-law.md",
     "date": "2026-12-17",
