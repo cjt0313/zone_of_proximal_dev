@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-22-robot-thermal-budget-derating-and-rma",
+    "file": "2026-12-22-robot-thermal-budget-derating-and-rma.md",
+    "date": "2026-12-22",
+    "title": "为什么机器人跑着跑着 VLA 就「掉帧卡顿」、半年后频频烧板？从整机热阻网络、端侧算力降频到可靠性与售后毛利账",
+    "summary": "实验室里跑得丝滑的端侧大模型和伺服驱动，一装进封闭机身就在客户现场频频降频掉帧甚至半年烧板。本文以热阻网络为核心，用一个 100 W 级具身机器人躯干的完整热预算算例，拆解端侧高算力模组与功率 PCB 的温升耦合、阿伦尼乌斯寿命衰减法则与降额红线，并量化热设计余量如何直接决定整机 BOM、现场返修率与毛利保卫战。",
+    "domain": "硬件与整机系统设计",
+    "level": "L3",
+    "tags": [
+      "热设计",
+      "功率PCB",
+      "降额设计",
+      "端侧算力",
+      "可靠性工程",
+      "BOM成本",
+      "硬件创业"
+    ]
+  },
+  {
     "slug": "2026-12-19-qdd-vs-harmonic-drive-inertia-and-bom",
     "file": "2026-12-19-qdd-vs-harmonic-drive-inertia-and-bom.md",
     "date": "2026-12-19",

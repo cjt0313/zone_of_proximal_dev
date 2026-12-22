@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:02:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:05:30 +0000</lastBuildDate>
+    <item>
+      <title>为什么机器人跑着跑着 VLA 就「掉帧卡顿」、半年后频频烧板？从整机热阻网络、端侧算力降频到可靠性与售后毛利账</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-22-robot-thermal-budget-derating-and-rma</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-22-robot-thermal-budget-derating-and-rma</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+      <description>实验室里跑得丝滑的端侧大模型和伺服驱动，一装进封闭机身就在客户现场频频降频掉帧甚至半年烧板。本文以热阻网络为核心，用一个 100 W 级具身机器人躯干的完整热预算算例，拆解端侧高算力模组与功率 PCB 的温升耦合、阿伦尼乌斯寿命衰减法则与降额红线，并量化热设计余量如何直接决定整机 BOM、现场返修率与毛利保卫战。</description>
+    </item>
     <item>
       <title>准直驱（QDD）还是谐波减速器？从反射惯量、接触力控到关节模组 BOM 与良率的系统权衡</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-19-qdd-vs-harmonic-drive-inertia-and-bom</link>
