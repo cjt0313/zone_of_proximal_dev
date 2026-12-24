@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:05:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:02:22 +0000</lastBuildDate>
+    <item>
+      <title>为什么首批量产「卖一台亏一台」不一定致命，但亏错地方必死？机器人毛利爬坡、学习曲线与 COGS 拆解实战</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-24-hardtech-gross-margin-ramp-and-learning-curve</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-24-hardtech-gross-margin-ramp-and-learning-curve</guid>
+      <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+      <description>样机阶段算出来的 45% 理论毛利，一到首批 50 台交付往往变成 -12% 的真实亏损。本文拆解机器人整机销货成本（COGS）的五层物理与财务结构，结合赖特定律（Wright's Law）与 50 → 500 → 5,000 台的完整毛利爬坡沙盘，区分「健康的规模摊销亏损」与「致命的结构性负贡献毛利」，并给出架构降本、工艺切换与融资毛利红线的实战推演。</description>
+    </item>
     <item>
       <title>为什么机器人跑着跑着 VLA 就「掉帧卡顿」、半年后频频烧板？从整机热阻网络、端侧算力降频到可靠性与售后毛利账</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-22-robot-thermal-budget-derating-and-rma</link>

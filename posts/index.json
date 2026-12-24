@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-24-hardtech-gross-margin-ramp-and-learning-curve",
+    "file": "2026-12-24-hardtech-gross-margin-ramp-and-learning-curve.md",
+    "date": "2026-12-24",
+    "title": "为什么首批量产「卖一台亏一台」不一定致命，但亏错地方必死？机器人毛利爬坡、学习曲线与 COGS 拆解实战",
+    "summary": "样机阶段算出来的 45% 理论毛利，一到首批 50 台交付往往变成 -12% 的真实亏损。本文拆解机器人整机销货成本（COGS）的五层物理与财务结构，结合赖特定律（Wright's Law）与 50 → 500 → 5,000 台的完整毛利爬坡沙盘，区分「健康的规模摊销亏损」与「致命的结构性负贡献毛利」，并给出架构降本、工艺切换与融资毛利红线的实战推演。",
+    "domain": "硬科技创业进阶与供应链",
+    "level": "L3",
+    "tags": [
+      "毛利爬坡",
+      "COGS拆解",
+      "制造学习曲线",
+      "单位经济模型",
+      "BOM降本",
+      "供应链管理",
+      "硬科技创业"
+    ]
+  },
+  {
     "slug": "2026-12-22-robot-thermal-budget-derating-and-rma",
     "file": "2026-12-22-robot-thermal-budget-derating-and-rma.md",
     "date": "2026-12-22",
