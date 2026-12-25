@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:02:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:02:40 +0000</lastBuildDate>
+    <item>
+      <title>为什么 275 TOPS 的端侧算力卡跑 7B VLA 还是「一顿一顿」？从内存带宽墙、异步 Action Chunking 到算力 BOM 选型</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-25-edge-vla-latency-async-control-and-compute-bom</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-25-edge-vla-latency-async-control-and-compute-bom</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 +0000</pubDate>
+      <description>实验室里在桌面旗舰 GPU 上跑得丝滑的 VLA 策略，一部署到机器人机载算力模组就掉到 5–8 Hz，甚至在接触抓取时出现剧烈抖动与撞击。本文从 Roofline 模型与内存带宽墙出发，量化拆解端侧 VLA 推理延迟的真实瓶颈，建立快慢双系统异步控制与 Action Chunking 延迟对齐的数学框架，并将推理引擎优化直接映射到端侧算力 BOM、散热功耗与量产盈亏平衡账。</description>
+    </item>
     <item>
       <title>为什么首批量产「卖一台亏一台」不一定致命，但亏错地方必死？机器人毛利爬坡、学习曲线与 COGS 拆解实战</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-24-hardtech-gross-margin-ramp-and-learning-curve</link>
