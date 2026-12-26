@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-26-robot-emc-emi-motor-noise-and-certification-cost",
+    "file": "2026-12-26-robot-emc-emi-motor-noise-and-certification-cost.md",
+    "date": "2026-12-26",
+    "title": "为什么电机一上电，腕部相机就掉帧、总线就报 Bus-Off？从整机 EMC 干扰路径、强弱电隔离到认证整改成本账",
+    "summary": "单测都完美的关节模组、腕部相机和端侧算力盒，一旦装进紧凑机壳联合上电，就会出现莫名其妙的相机断流、编码器丢包，更会在量产前的 EMC 认证实验室直接挂科。本文用第一性原理拆解强电 FOC 开关噪声耦合进弱电信号的两条物理路径（差模与共模），给出接地、屏蔽、滤波与线束走线的可落地设计表，并将「EVT 前置设计」与「DVT 暗室返工」的 BOM、认证费与延期 Burn Rate 算成一笔清晰的商业账。",
+    "domain": "硬件与整机系统设计",
+    "level": "L3",
+    "tags": [
+      "EMC电磁兼容",
+      "强弱电隔离",
+      "PCB设计",
+      "线束与屏蔽",
+      "电机驱动",
+      "机器人视觉硬件",
+      "认证合规成本"
+    ]
+  },
+  {
     "slug": "2026-12-25-edge-vla-latency-async-control-and-compute-bom",
     "file": "2026-12-25-edge-vla-latency-async-control-and-compute-bom.md",
     "date": "2026-12-25",
