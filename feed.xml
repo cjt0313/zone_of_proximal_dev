@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:03:10 +0000</lastBuildDate>
+    <item>
+      <title>为什么给了 15% 期权池，核心算法和机电骨干还是在量产前离职？硬科技 ESOP、行权陷阱与研发激励的量化设计</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-27-hardtech-esop-vesting-and-rd-incentive-design</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-27-hardtech-esop-vesting-and-rd-incentive-design</guid>
+      <pubDate>Sun, 27 Dec 2026 04:00:00 +0000</pubDate>
+      <description>许多机器人创业公司在天使轮和 A 轮慷慨划出 15% 的期权池（ESOP），却发现在最关键的 DVT/PVT 量产攻坚期，核心算法科学家和资深机电工程师依然带着未行权的期权离职。本文跳过基础股权科普，从员工视角的风险折现模型出发，拆解硬科技 7–10 年长周期下的两个隐蔽结构性陷阱——90 天离职行权窗口（PTE）与第 4 年末归属悬崖，给出软硬件分层薪酬菜单、常青滚动增发（Evergreen Refresh）与 NPI 阶段门绑定的量化期权池预算方案。</description>
+    </item>
     <item>
       <title>为什么电机一上电，腕部相机就掉帧、总线就报 Bus-Off？从整机 EMC 干扰路径、强弱电隔离到认证整改成本账</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-26-robot-emc-emi-motor-noise-and-certification-cost</link>
