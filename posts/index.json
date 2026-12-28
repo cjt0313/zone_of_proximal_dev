@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2026-12-28-sim2real-dynamics-gap-contact-force-and-fleet-cost",
+    "file": "2026-12-28-sim2real-dynamics-gap-contact-force-and-fleet-cost.md",
+    "date": "2026-12-28",
+    "title": "为什么仿真里 95% 成功率的接触操作，上真机就「弹飞、卡死、报过流」？从动力学失配、接触刚度边界到批量部署的 Sim2Real 成本账",
+    "summary": "仿真引擎里跑出 95% 成功率的插拔、拧盖或灵巧抓取策略，一部署到真机往往在接触瞬间高频弹跳、楔紧卡死或触发关节过流。本文从刚体动力学与接触刚度突变出发，量化拆解自由空间与强接触任务的本质鸿沟、SysID 与域随机化（DR）的数学分工，并将「算法补丁 vs 硬件柔顺/力传感 vs 产线自动辨识」映射到 50 台到 1,000 台量产的工程经济账。",
+    "domain": "机器人核心工程与接触动力学",
+    "level": "L3",
+    "tags": [
+      "Sim2Real",
+      "动力学辨识",
+      "接触力控",
+      "域随机化",
+      "阻抗控制",
+      "批量标定",
+      "硬件成本"
+    ]
+  },
+  {
     "slug": "2026-12-27-hardtech-esop-vesting-and-rd-incentive-design",
     "file": "2026-12-27-hardtech-esop-vesting-and-rd-incentive-design.md",
     "date": "2026-12-27",

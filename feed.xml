@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:03:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:02:46 +0000</lastBuildDate>
+    <item>
+      <title>为什么仿真里 95% 成功率的接触操作，上真机就「弹飞、卡死、报过流」？从动力学失配、接触刚度边界到批量部署的 Sim2Real 成本账</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-28-sim2real-dynamics-gap-contact-force-and-fleet-cost</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-28-sim2real-dynamics-gap-contact-force-and-fleet-cost</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+      <description>仿真引擎里跑出 95% 成功率的插拔、拧盖或灵巧抓取策略，一部署到真机往往在接触瞬间高频弹跳、楔紧卡死或触发关节过流。本文从刚体动力学与接触刚度突变出发，量化拆解自由空间与强接触任务的本质鸿沟、SysID 与域随机化（DR）的数学分工，并将「算法补丁 vs 硬件柔顺/力传感 vs 产线自动辨识」映射到 50 台到 1,000 台量产的工程经济账。</description>
+    </item>
     <item>
       <title>为什么给了 15% 期权池，核心算法和机电骨干还是在量产前离职？硬科技 ESOP、行权陷阱与研发激励的量化设计</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-27-hardtech-esop-vesting-and-rd-incentive-design</link>
