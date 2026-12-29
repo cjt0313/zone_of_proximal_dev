@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:02:56 +0000</lastBuildDate>
+    <item>
+      <title>为什么机器人一发力，算力卡就黑屏、一急停就炸驱动板？从 BMS 瞬态压降、再生制动泵升到整机配电（PDN）成本账</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-29-robot-pdn-bms-voltage-sag-regen-and-power-bom</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-29-robot-pdn-bms-voltage-sag-regen-and-power-bom</guid>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+      <description>机器人样机在实验室接稳压电源跑得丝滑，装上电池跑全身发力、急停或低温作业时，却频繁出现「算力卡瞬间掉电重启」「满电急停击穿驱动板 MOS」「插电池打火烧口」三大顽疾。本文从 48V 整机配电网络（PDN）的等效阻抗与能量守恒出发，拆解瞬态压降、再生制动母线泵升与预充浪涌三个物理瓶颈，并将电芯选型、防护 BOM、安规认证与换电架构映射到量产成本与现场 RMA 现金流账。</description>
+    </item>
     <item>
       <title>为什么仿真里 95% 成功率的接触操作，上真机就「弹飞、卡死、报过流」？从动力学失配、接触刚度边界到批量部署的 Sim2Real 成本账</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-28-sim2real-dynamics-gap-contact-force-and-fleet-cost</link>
