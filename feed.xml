@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:02:56 +0000</lastBuildDate>
+    <item>
+      <title>为什么实验室跑得丝滑的机器人，进了工厂却被 EHS 一票否决？从 ISO 13849 PLd、硬线 STO 到安全硬件与准入成本账</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-30-robot-functional-safety-pld-sto-and-compliance-bom</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-30-robot-functional-safety-pld-sto-and-compliance-bom</guid>
+      <pubDate>Wed, 30 Dec 2026 04:00:00 +0000</pubDate>
+      <description>许多机器人样机在实验室和展会上表现惊艳，但一旦进入汽车、3C 或物流大客户的工厂 PoC，往往在进场前就被 EHS（环境、健康与安全）部门一票否决。原因不在于抓取成功率不够高，而在于「软件急停」和「大模型视觉避障」在工业功能安全体系里的置信度为零。本文从 ISO 13849 Cat.3 PLd 的双通道硬件冗余出发，用具体数字拆解人机碰撞动能边界、硬线 STO 与受控停止 SS1 的机电差异，并将三档安全架构的 BOM、第三方认证 NRE 与大客户销售回款周期算成一笔清晰的商业账。</description>
+    </item>
     <item>
       <title>为什么机器人一发力，算力卡就黑屏、一急停就炸驱动板？从 BMS 瞬态压降、再生制动泵升到整机配电（PDN）成本账</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2026-12-29-robot-pdn-bms-voltage-sag-regen-and-power-bom</link>
