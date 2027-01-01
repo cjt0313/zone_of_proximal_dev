@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2027-01-01-avl-dual-sourcing-switching-cost-and-real-options",
+    "file": "2027-01-01-avl-dual-sourcing-switching-cost-and-real-options.md",
+    "date": "2027-01-01",
+    "title": "为什么「纸面省 30% BOM」的国产替代，量产反而让你亏掉半年跑道？核心器件双源备份（AVL）、切换成本与断供期权定价",
+    "summary": "机器人公司从百台迈向千台量产时，最常见的降本动作就是对 MCU、编码器、谐波减速器等核心器件做国产替代。但许多团队在纸面算出「单台省 30% BOM」后，量产却遭遇 FOC 振荡、产线直通率暴跌、认证重测与交付延期，反而亏掉半年现金流。本文从全周期切换净现值方程与断供实物期权定价出发，拆解四类核心器件的盈亏平衡点与隐蔽工程失效边界，给出一套面向创业者的 AVL 分层治理与议价实战框架。",
+    "domain": "供应链与硬科技创业进阶",
+    "level": "L3",
+    "tags": [
+      "供应链管理",
+      "AVL双源备份",
+      "国产替代",
+      "切换成本",
+      "实物期权",
+      "BOM降本",
+      "关节与电控器件"
+    ]
+  },
+  {
     "slug": "2026-12-30-robot-functional-safety-pld-sto-and-compliance-bom",
     "file": "2026-12-30-robot-functional-safety-pld-sto-and-compliance-bom.md",
     "date": "2026-12-30",
