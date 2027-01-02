@@ -5,7 +5,14 @@
     <link>https://cjt0313.github.io/zone_of_proximal_dev</link>
     <description>基于维果茨基最近发展区理论的每日深度认知拓展专栏：AI 与机器人视觉、核心工程、电机控制、硬件整机、供应链 BOM 与硬科技创业进阶。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:02:41 +0000</lastBuildDate>
+    <item>
+      <title>为什么仿真丝滑的全身规划与 WBC，上真机却频频「甩臂急停、节拍不达标」？从奇异点速度爆炸、实时 QP 约束到产线 OEE 与关节寿命账</title>
+      <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2027-01-02-wbc-kinodynamic-constraints-singularity-and-oee</link>
+      <guid isPermaLink="true">https://cjt0313.github.io/zone_of_proximal_dev/?post=2027-01-02-wbc-kinodynamic-constraints-singularity-and-oee</guid>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 +0000</pubDate>
+      <description>许多机器人团队在仿真和实验室低速演示中跑出了 100% 的抓取成功率，但一到客户产线拉满节拍，双臂就开始在伸展边界「甩臂过流」、实时 QP 求解器偶发无解报错，或者被迫限速 50% 导致产能腰斩。本文从雅可比最小奇异值、1 kHz 分层 QP 软硬约束与 Jerk 冲击的立方寿命律出发，拆解运动规划与全身控制（WBC）上真机的四大隐形杀手，并量化推演 1 秒节拍与长尾急停如何直接决定客户 ROI、产线 OEE 与公司毛利。</description>
+    </item>
     <item>
       <title>为什么「纸面省 30% BOM」的国产替代，量产反而让你亏掉半年跑道？核心器件双源备份（AVL）、切换成本与断供期权定价</title>
       <link>https://cjt0313.github.io/zone_of_proximal_dev/?post=2027-01-01-avl-dual-sourcing-switching-cost-and-real-options</link>

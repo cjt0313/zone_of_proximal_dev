@@ -1,5 +1,23 @@
 [
   {
+    "slug": "2027-01-02-wbc-kinodynamic-constraints-singularity-and-oee",
+    "file": "2027-01-02-wbc-kinodynamic-constraints-singularity-and-oee.md",
+    "date": "2027-01-02",
+    "title": "为什么仿真丝滑的全身规划与 WBC，上真机却频频「甩臂急停、节拍不达标」？从奇异点速度爆炸、实时 QP 约束到产线 OEE 与关节寿命账",
+    "summary": "许多机器人团队在仿真和实验室低速演示中跑出了 100% 的抓取成功率，但一到客户产线拉满节拍，双臂就开始在伸展边界「甩臂过流」、实时 QP 求解器偶发无解报错，或者被迫限速 50% 导致产能腰斩。本文从雅可比最小奇异值、1 kHz 分层 QP 软硬约束与 Jerk 冲击的立方寿命律出发，拆解运动规划与全身控制（WBC）上真机的四大隐形杀手，并量化推演 1 秒节拍与长尾急停如何直接决定客户 ROI、产线 OEE 与公司毛利。",
+    "domain": "机器人核心工程与运动控制",
+    "level": "L3",
+    "tags": [
+      "全身控制WBC",
+      "Kinodynamic规划",
+      "实时QP求解",
+      "奇异点保护",
+      "运动控制",
+      "产线OEE",
+      "关节寿命"
+    ]
+  },
+  {
     "slug": "2027-01-01-avl-dual-sourcing-switching-cost-and-real-options",
     "file": "2027-01-01-avl-dual-sourcing-switching-cost-and-real-options.md",
     "date": "2027-01-01",
